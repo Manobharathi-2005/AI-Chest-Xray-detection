@@ -1,0 +1,16 @@
+{
+  "mano_2005": {
+    "password": "fa40ee6600fa8802563846a631fb777fae3da9464707c7137a83d79e9205334c",
+    "full_name": "mano",
+    "role": "Researcher",
+    "scans_run": 1
+  },
+  "deepan123": {
+    "password": "629c6438f344bcd5f24d5b810d4f86856003806982a585a184ab76f4ada06212",
+    "full_name": "deepan",
+    "role": "Researcher",
+    "scans_run": 13,
+    "plan": "Basic",
+    "scans_remaining": 9
+  }
+}
